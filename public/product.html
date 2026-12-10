@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — CodeAlpha Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" id="product-breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html">Home</a>
+        <span>/</span>
+        <a href="/products.html">Shop</a>
+      </nav>
+
+      <div id="product-detail-container">
+        <div class="product-detail-grid">
+          <div class="skeleton" style="height: 420px;"></div>
+          <div class="skeleton" style="height: 420px;"></div>
+        </div>
+      </div>
+
+      <section class="section" id="related-section" style="display: none;">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Related Products</h2>
+            <p class="section-subtitle">More essentials from the same collection.</p>
+          </div>
+        </div>
+        <div class="products-grid" id="related-products-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/state.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>

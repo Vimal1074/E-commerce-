@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All Products — CodeAlpha Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Shop All Products</h1>
+        <p>Filter by category, search by keyword, compare ratings, and order with live inventory accuracy.</p>
+      </div>
+    </section>
+
+    <div class="container catalog-layout">
+      <aside class="filters-panel" aria-label="Product filters">
+        <div class="filter-group">
+          <label class="filter-label" for="filter-search">Search</label>
+          <input
+            type="search"
+            id="filter-search"
+            class="form-control"
+            placeholder="Keyword, brand, feature..."
+          />
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Categories</span>
+          <div class="category-pills" id="category-pills">
+            <button type="button" class="category-pill active" data-category="">All Categories</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Price Range ($)</span>
+          <div class="price-inputs">
+            <input type="number" id="filter-min-price" class="form-control" placeholder="Min" min="0" step="1" />
+            <input type="number" id="filter-max-price" class="form-control" placeholder="Max" min="0" step="1" />
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="checkbox-row">
+            <input type="checkbox" id="filter-in-stock" />
+            <span>In Stock Only</span>
+          </label>
+        </div>
+
+        <button type="button" id="reset-filters-btn" class="btn btn-outline btn-block btn-sm">
+          Reset Filters
+        </button>
+      </aside>
+
+      <section>
+        <div class="catalog-toolbar">
+          <div class="catalog-results-count" id="results-count">Loading products...</div>
+          <div class="catalog-controls">
+            <label for="sort-select" style="font-size: 0.875rem; font-weight: 600; color: var(--ink-muted);">Sort by:</label>
+            <select id="sort-select" class="form-control" style="width: auto; min-width: 190px; height: 38px;">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+              <option value="newest">Newest Arrivals</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="catalog-products-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="skeleton" style="height: 340px;"></div>
+          <div class="skeleton" style="height: 340px;"></div>
+          <div class="skeleton" style="height: 340px;"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/state.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

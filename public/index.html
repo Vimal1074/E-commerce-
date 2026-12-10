@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Store — Modern Tech &amp; Workspace Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="hero-eyebrow">New Season Collection &bull; 2026</div>
+            <h1 class="hero-title">Precision gear for work, sound, and travel.</h1>
+            <p class="hero-subtitle">
+              Discover studio-grade audio, tactile keyboards, ergonomic workspace upgrades, and travel-ready optics—delivered straight to your door with Cash on Delivery.
+            </p>
+            <div class="hero-cta">
+              <a href="/products.html" class="btn btn-primary btn-lg">Shop All Products</a>
+              <a href="/products.html?category=Audio%20%26%20Headphones" class="btn btn-outline btn-lg">Explore Audio</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-showcase" id="hero-showcase">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80"
+                alt="AeroStudio ANC Wireless Headphones"
+                onerror="this.onerror=null;this.src='/images/placeholder.svg';"
+              />
+              <div class="hero-showcase-meta">
+                <div>
+                  <h3>AeroStudio ANC Wireless</h3>
+                  <span>Featured Flagship &bull; $249.99</span>
+                </div>
+                <a href="/products.html?featured=1" class="btn btn-primary btn-sm">View Featured</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-item">
+            <div class="trust-icon">🚚</div>
+            <div>
+              <h4>Free Shipping $100+</h4>
+              <p>Complimentary express shipping on qualifying orders.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">💵</div>
+            <div>
+              <h4>Cash on Delivery</h4>
+              <p>Pay conveniently at your doorstep when your order arrives.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">📦</div>
+            <div>
+              <h4>Live Stock Tracking</h4>
+              <p>Real-time inventory verification on every item.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">🔒</div>
+            <div>
+              <h4>Protected Accounts</h4>
+              <p>Encrypted passwords and full order history tracking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Explore curated hardware across five signature collections.</p>
+          </div>
+          <a href="/products.html" class="btn btn-outline btn-sm">Browse Catalog &rarr;</a>
+        </div>
+        <div class="categories-grid" id="categories-grid">
+          <div class="skeleton" style="height: 120px;"></div>
+          <div class="skeleton" style="height: 120px;"></div>
+          <div class="skeleton" style="height: 120px;"></div>
+          <div class="skeleton" style="height: 120px;"></div>
+          <div class="skeleton" style="height: 120px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 12px; padding-bottom: 64px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Customer favorites with verified ratings and ready-to-ship stock.</p>
+          </div>
+          <a href="/products.html" class="btn btn-primary btn-sm">View All Products &rarr;</a>
+        </div>
+        <div class="products-grid" id="featured-products-grid">
+          <div class="skeleton" style="height: 340px;"></div>
+          <div class="skeleton" style="height: 340px;"></div>
+          <div class="skeleton" style="height: 340px;"></div>
+          <div class="skeleton" style="height: 340px;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/state.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
